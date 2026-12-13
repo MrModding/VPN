@@ -1,107 +1,93 @@
 [
   {
     "id": 1,
-    "name": "United Kingdom",
-    "countryCode": "gb",
-    "city": "Free-8202",
-    "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.199:8080#%F0%9F%87%AC%F0%9F%87%A7%20%E8%8B%B1%E5%9B%BD%20CCZZUU.TOP%206"
+    "name": "Austria",
+    "countryCode": "at",
+    "city": "Vienna",
+    "config": "vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIvP1RFTEVHUkFNLS1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi0tVEVMRUdSQU0iLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoi8J+HpvCfh7kgMTM0IC0gQVQgLSBWTWVzcy9UTFMgLSAxMjcwIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9"
   },
   {
     "id": 2,
-    "name": "United States",
-    "countryCode": "us",
-    "city": "Free-31519",
-    "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.40.57.134:19999#%F0%9F%87%BA%F0%9F%87%B8%5Bwww.v2nodes.com%5D%20ss-US-1616..."
+    "name": "Austria #2",
+    "countryCode": "at",
+    "city": "Vienna",
+    "config": "vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIvP1RFTEVHUkFNLStCMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi1CMkh1Yi0tVEVMRUdSQU0iLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoi8J+HpvCfh7kgMTM1IC0gQVQgLSBWTWVzcy9UTFMgLSAxMjcwIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9"
   },
   {
     "id": 3,
-    "name": "United Kingdom #2",
-    "countryCode": "gb",
-    "city": "Free-28658",
-    "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.176.204.18:19999#%F0%9F%87%A9%F0%9F%87%AA%5Bwww.v2nodes.com%5D%20ss-DE-1602..."
+    "name": "Austria #3",
+    "countryCode": "at",
+    "city": "Vienna",
+    "config": "vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoi8J+HpvCfh7kgMTMyIC0gQVQgLSBWTWVzcy9UTFMgLSAxMjcwIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9"
   },
   {
     "id": 4,
-    "name": "United States #2",
-    "countryCode": "us",
-    "city": "Free-8936",
-    "config": "ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@156.146.38.170:443#US%E7%BE%8E%E5%9B%BD%28mibei77.com%20%E7%B1%B3%E8%B4%9D%E8%8A%82%E7%82%B9%E5%88%86%E4%BA%AB%29"
+    "name": "Austria #4",
+    "countryCode": "at",
+    "city": "Vienna",
+    "config": "vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoi8J+HpvCfh7kgMTM2IC0gQVQgLSBWTWVzcy9UTFMgLSAxMjcwIiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9"
   },
   {
     "id": 5,
-    "name": "Netherlands",
-    "countryCode": "nl",
-    "city": "Free-4826",
-    "config": "vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@51.158.206.98:23576?security=reality&type=tcp&sni=fuck.rkn&fp=chrome&flow=xtls-rprx-vision&sid=01&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&encryption=none#%E6%9C%AA%E7%9F%A5%20VLESS-07%20%7C%20free-nodes"
+    "name": "Canada",
+    "countryCode": "ca",
+    "city": "Toronto",
+    "config": "vmess://eyJhZGQiOiIyMy4xNjIuMjAwLjE5OCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiLwn4eo8J+HpiAxNjggLSBDQSAtIFZNZXNzIC0gMTgwMDAiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoibm9uZSIsInR5cGUiOiIiLCJ2IjoiMiIsInZjbiI6IiJ9"
   },
   {
     "id": 6,
-    "name": "Estonia",
-    "countryCode": "ee",
-    "city": "Tallinn",
-    "config": "vless://0173d52e-8e1b-4681-831e-11529677b72f@one.alpheratzz.org:8443?security=tls&alpn=h2&encryption=none&insecure=0&headerType=&fp=safari&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=api-6b04608f.adhil.uk#%5Bopenproxylist.com%5D%20%2016244445"
+    "name": "Germany",
+    "countryCode": "de",
+    "city": "Nuremberg",
+    "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQWV9GSmV5Z0hPR3ByXzhDLUYxZ2pHTGpHSllBaURvTA@uk.fusetea.ir:154#%F0%9F%87%A9%F0%9F%87%AA%2056%20-%20DE%20-%20SS%2FAEAD%20-%20154"
   },
   {
     "id": 7,
-    "name": "Germany",
-    "countryCode": "de",
-    "city": "Berlin",
-    "config": "vless://0a480d10-8da3-d465-1fb1-c45ceb8d8edf@8e20f9103865.xirzema.ir:2091?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=static.43.205.107.91.clients.your-server.de#%F0%9F%87%AC%F0%9F%87%A7%20%F0%9D%97%A8%F0%9D%97%BB%F0%9D%97%B6%F0%9D%98%81%F0%9D%97%B2%F0%9D%97%B1%20%F0%9D%97%9E%F0%9D%97%B6%F0%9D%97%BB%F0%9D%97%B4%F0%9D%97%B1%F0%9D%97%BC%F0%9D%97%BA%20%C2%B7%20%E1%B4%B0%E2%81%B1%CA%B3%E1%B5%89%E1%B6%9C%E1%B5%97%20%C2%B9"
+    "name": "India",
+    "countryCode": "in",
+    "city": "Mumbai",
+    "config": "vmess://eyJhZGQiOiIxNTIuNjcuOC4yMDUiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6ImluLTE1Mi42Ny44LjIwNS0wMjUwIiwiaWQiOiI5ZGI0YzcwOC1hZWY4LTQzNTktODIxYi0zOGU0Nzk5MGJlMGQiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvIiwicGNzIjoiIiwicG9ydCI6IjgwIiwicHMiOiLwn4eu8J+HsyAxMiAtIElOIC0gVk1lc3MvV1MgLSA4MCIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJub25lIiwidHlwZSI6IiIsInYiOiIyIiwidmNuIjoiIn0="
   },
   {
     "id": 8,
-    "name": "Germany #2",
-    "countryCode": "de",
-    "city": "Nuremberg",
-    "config": "vless://0a480d10-8da3-d465-1fb1-c45ceb8d8edf@9e20f9103865.xirzema.ir:8443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=static.156.24.203.116.clients.your-server.de#%F0%9F%87%A9%F0%9F%87%AA%20%F0%9D%97%9A%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%BA%F0%9D%97%AE%F0%9D%97%BB%F0%9D%98%86%20%C2%B7%20%E1%B4%B0%E2%81%B1%CA%B3%E1%B5%89%E1%B6%9C%E1%B5%97%20%C2%B9"
+    "name": "India #2",
+    "countryCode": "in",
+    "city": "Mumbai",
+    "config": "vmess://eyJhZGQiOiIxNTIuNjcuOC4yMDUiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6ImluLTE1Mi42Ny44LjIwNS0wMjAwIiwiaWQiOiI5ZGI0YzcwOC1hZWY4LTQzNTktODIxYi0zOGU0Nzk5MGJlMGQiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvIiwicGNzIjoiIiwicG9ydCI6IjgwIiwicHMiOiLwn4eu8J+HsyAxNiAtIElOIC0gVk1lc3MvV1MgLSA4MCIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJub25lIiwidHlwZSI6IiIsInYiOiIyIiwidmNuIjoiIn0="
   },
   {
     "id": 9,
-    "name": "Germany #3",
-    "countryCode": "de",
-    "city": "Falkenstein",
-    "config": "vless://0a480d10-8da3-d465-1fb1-c45ceb8d8edf@8e20f9103865.xirzema.ir:8443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=static.43.205.107.91.clients.your-server.de&fp=chrome&alpn=h2%2Chttp%2F1.1#%F0%9F%87%A9%F0%9F%87%AA%20%F0%9D%97%9A%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%BA%F0%9D%97%AE%F0%9D%97%BB%F0%9D%98%86%20%C2%B7%20%E1%B4%B0%E2%81%B1%CA%B3%E1%B5%89%E1%B6%9C%E1%B5%97%20%C2%B3"
+    "name": "Singapore",
+    "countryCode": "sg",
+    "city": "Singapore",
+    "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTotVzJCNWFJY2tJU0pwTUJNei1OYVR3@172.237.73.233:1081#%F0%9F%87%B8%F0%9F%87%AC%2027%20-%20SG%20-%20SS%2FAEAD%20-%201081"
   },
   {
     "id": 10,
-    "name": "Germany #4",
-    "countryCode": "de",
-    "city": "Essen",
-    "config": "vless://0a480d10-8da3-d465-1fb1-c45ceb8d8edf@static.237.152.62.46.clients.your-server.de:8009?encryption=none&type=tcp&security=tls&sni=hy.cksurge.ir&fp=chrome&alpn=h2%2Chttp%2F1.1#%F0%9F%87%A9%F0%9F%87%AA%20%F0%9D%97%9A%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%BA%F0%9D%97%AE%F0%9D%97%BB%F0%9D%98%86%20%C2%B7%20%E1%B4%B0%E2%81%B1%CA%B3%E1%B5%89%E1%B6%9C%E1%B5%97%20%E2%81%B7"
+    "name": "United States",
+    "countryCode": "us",
+    "city": "Atlanta",
+    "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.215.132.18:19999#%F0%9F%87%AA%F0%9F%87%B8%20235%20-%20ES%20-%20SS%2FAEAD%20-%2019999"
   },
   {
     "id": 11,
-    "name": "Germany #5",
-    "countryCode": "de",
-    "city": "Falkenstein",
-    "config": "vless://0a480d10-8da3-d465-1fb1-c45ceb8d8edf@8e20f9103865.xirzema.ir:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=static.43.205.107.91.clients.your-server.de&fp=chrome&alpn=h2%2Chttp%2F1.1#%F0%9F%87%A9%F0%9F%87%AA%20%F0%9D%97%9A%F0%9D%97%B2%F0%9D%97%BF%F0%9D%97%BA%F0%9D%97%AE%F0%9D%97%BB%F0%9D%98%86%20%C2%B7%20%E1%B4%B0%E2%81%B1%CA%B3%E1%B5%89%E1%B6%9C%E1%B5%97%20%E2%81%B4"
+    "name": "United States #2",
+    "countryCode": "us",
+    "city": "Ashburn",
+    "config": "vmess://eyJhZGQiOiI2Ny4yMjAuOTUuMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiLyIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoi8J+HuvCfh7ggOTYgLSBVUyAtIFZNZXNzIC0gMTgwMDAiLCJzY3kiOiJhZXMtMTI4LWdjbSIsInNuaSI6IiIsInRscyI6Im5vbmUiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0="
   },
   {
     "id": 12,
-    "name": "United Kingdom #3",
-    "countryCode": "gb",
-    "city": "Poplar",
-    "config": "vless://0a480d10-8da3-d465-1fb1-c45ceb8d8edf@9e20f9103865.xirzema.ir:2091?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=static.156.24.203.116.clients.your-server.de&fp=chrome&alpn=h2%2Chttp%2F1.1#%F0%9F%87%AC%F0%9F%87%A7%20%F0%9D%97%A8%F0%9D%97%BB%F0%9D%97%B6%F0%9D%98%81%F0%9D%97%B2%F0%9D%97%B1%20%F0%9D%97%9E%F0%9D%97%B6%F0%9D%97%BB%F0%9D%97%B4%F0%9D%97%B1%F0%9D%97%BC%F0%9D%97%BA%20%C2%B7%20%E1%B4%B0%E2%81%B1%CA%B3%E1%B5%89%E1%B6%9C%E1%B5%97%20%C2%B2"
+    "name": "United States #3",
+    "countryCode": "us",
+    "city": "Marietta",
+    "config": "vmess://eyJhZGQiOiIzOC4xMTAuMS4yNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Ii8/VGVsZWdyYW0tLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicGNzIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiLwn4e68J+HuCAxNzMgLSBVUyAtIFZNZXNzIC0gMTgwMDAiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoibm9uZSIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ=="
   },
   {
     "id": 13,
-    "name": "Sweden",
-    "countryCode": "se",
-    "city": "Stockholm",
-    "config": "vless://0a480d10-8da3-d465-1fb1-c45ceb8d8edf@static.237.152.62.46.clients.your-server.de:4864?encryption=mlkem768x25519plus.native.0rtt.Wbje6bAPUUE9F4cQnfzTP8K6ozHj7urUYIZXvCfY9D0&type=tcp&path=%2Fapi%2Fv1%2Fstream&headerType=http#%F0%9F%87%B8%F0%9F%87%AA%20%F0%9D%97%A6%F0%9D%98%84%F0%9D%97%B2%F0%9D%97%B1%F0%9D%97%B2%F0%9D%97%BB%20%C2%B7%20%E1%B4%B0%E2%81%B1%CA%B3%E1%B5%89%E1%B6%9C%E1%B5%97"
-  },
-  {
-    "id": 14,
-    "name": "Finland",
-    "countryCode": "fi",
-    "city": "Helsinki",
-    "config": "vless://0a480d10-8da3-d465-1fb1-c45ceb8d8edf@4e20f9103865.xirzema.ir:2091?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=static.124.221.108.65.clients.your-server.de&fp=chrome&alpn=h2%2Chttp%2F1.1#%F0%9F%87%AC%F0%9F%87%A7%20%F0%9D%97%A8%F0%9D%97%BB%F0%9D%97%B6%F0%9D%98%81%F0%9D%97%B2%F0%9D%97%B1%20%F0%9D%97%9E%F0%9D%97%B6%F0%9D%97%BB%F0%9D%97%B4%F0%9D%97%B1%F0%9D%97%BC%F0%9D%97%BA%20%C2%B7%20%E1%B4%B0%E2%81%B1%CA%B3%E1%B5%89%E1%B6%9C%E1%B5%97%20%C2%B3%20%C2%B7%20%E1%B4%B9%E1%B6%9C%E1%B4%B5"
-  },
-  {
-    "id": 15,
-    "name": "Finland #2",
-    "countryCode": "fi",
-    "city": "Helsinki",
-    "config": "vless://0a480d10-8da3-d465-1fb1-c45ceb8d8edf@4e20f9103865.xirzema.ir:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=static.124.221.108.65.clients.your-server.de&fp=chrome&alpn=h2%2Chttp%2F1.1#%F0%9F%87%AB%F0%9F%87%AE%20%F0%9D%97%99%F0%9D%97%B6%F0%9D%97%BB%F0%9D%97%B9%F0%9D%97%AE%F0%9D%97%BB%F0%9D%97%B1%20%C2%B7%20%E1%B4%B0%E2%81%B1%CA%B3%E1%B5%89%E1%B6%9C%E1%B5%97%20%C2%B2%20%C2%B7%20%E1%B4%B9%E1%B6%9C%E1%B4%B5"
+    "name": "United States #4",
+    "countryCode": "us",
+    "city": "Marietta",
+    "config": "vmess://eyJhZGQiOiJsZXZpa28tdXMxNDY1LnNob3BpbmdnZ2cuaXIiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwY3MiOiIiLCJwb3J0IjoiMTgwMDAiLCJwcyI6IvCfh7rwn4e4IDE4NCAtIFVTIC0gVk1lc3MgLSAxODAwMCIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiJub25lIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9"
   }
 ]
